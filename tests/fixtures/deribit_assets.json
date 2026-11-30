@@ -1,0 +1,31 @@
+{
+  "currencies": [
+    {"currency": "BTC"},
+    {"currency": "ETH"},
+    {"currency": "USDC"}
+  ],
+  "spots": {"BTC": 100.0, "ETH": 200.0},
+  "instruments": {
+    "BTC": [
+      {"instrument_name": "BTC-01JAN30-100-C", "expiration_timestamp": "2030-01-01T00:00:00+00:00", "is_active": true},
+      {"instrument_name": "BTC-01JAN30-100-P", "expiration_timestamp": "2030-01-01T00:00:00+00:00", "is_active": true}
+    ],
+    "ETH": [
+      {"instrument_name": "ETH-01JAN30-200-C", "expiration_timestamp": "2030-01-01T00:00:00+00:00", "is_active": true},
+      {"instrument_name": "ETH-01JAN30-200-P", "expiration_timestamp": "2030-01-01T00:00:00+00:00", "is_active": true}
+    ],
+    "USDC": []
+  },
+  "summaries": {
+    "BTC-01JAN30-100-C": {"open_interest": 10.0, "volume": 2.0},
+    "BTC-01JAN30-100-P": {"open_interest": 8.0, "volume": 1.0},
+    "ETH-01JAN30-200-C": {"open_interest": 5.0, "volume": 1.0},
+    "ETH-01JAN30-200-P": {"open_interest": 4.0, "volume": 1.0}
+  },
+  "ticks": {
+    "BTC-01JAN30-100-C": {"mark_price": 5.0, "mark_iv": 0.5, "timestamp": "2030-01-01T00:00:00+00:00", "greeks": {"gamma": 0.01, "delta": 0.5}},
+    "BTC-01JAN30-100-P": {"mark_price": 5.0, "mark_iv": 0.5, "timestamp": "2030-01-01T00:00:00+00:00", "greeks": {"gamma": 0.01, "delta": -0.5}},
+    "ETH-01JAN30-200-C": {"mark_price": 8.0, "mark_iv": 0.6, "timestamp": "2030-01-01T00:00:00+00:00", "greeks": {"gamma": 0.02, "delta": 0.5}},
+    "ETH-01JAN30-200-P": {"mark_price": 8.0, "mark_iv": 0.6, "timestamp": "2030-01-01T00:00:00+00:00", "greeks": {"gamma": 0.02, "delta": -0.5}}
+  }
+}

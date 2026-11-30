@@ -1,0 +1,35 @@
+{
+  "jsonrpc": "2.0",
+  "result": {
+    "timestamp": 1786122817480,
+    "state": "open",
+    "stats": {
+      "high": 65391.5,
+      "low": 64120.5,
+      "price_change": -0.0471,
+      "volume": 3032.94109304,
+      "volume_usd": 195876530.0,
+      "volume_notional": 195876530.0
+    },
+    "instrument_name": "BTC-PERPETUAL",
+    "settlement_price": 64265.47,
+    "index_price": 64658.32,
+    "last_price": 64670.0,
+    "min_price": 63701.0,
+    "max_price": 65641.5,
+    "open_interest": 718388230,
+    "mark_price": 64671.25,
+    "interest_value": 0.00041190087682222614,
+    "best_ask_price": 64670.5,
+    "best_bid_price": 64670.0,
+    "estimated_delivery_price": 64658.32,
+    "best_ask_amount": 310.0,
+    "best_bid_amount": 80030.0,
+    "current_funding": 0.0,
+    "funding_8h": 8e-07
+  },
+  "usIn": 1786122817489408,
+  "usOut": 1786122817489700,
+  "usDiff": 292,
+  "testnet": false
+}

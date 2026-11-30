@@ -1,0 +1,35 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opengex"
+version = "0.1.0"
+description = "Open-source cross-asset options positioning monitor for GEX, OI, DEX, VEX and CHEX."
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.24", "plotly>=5.18", "requests>=2.31", "fastapi>=0.115", "uvicorn>=0.30", "httpx2>=2.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.10"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["*.ipynb"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+ignore_missing_imports = true
+exclude = ["^tests/"]
